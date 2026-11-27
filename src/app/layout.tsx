@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://isjb.pages.dev"),
+  metadataBase: new URL("https://indianstartups.work"),
   title: "Indian Startup Jobs Board",
   description:
     "Browse jobs at top VC-backed startups in India. Companies from PeakXV, Accel, Lightspeed, Nexus VP, General Catalyst, and Blume Ventures — all in one place.",

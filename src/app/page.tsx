@@ -14,7 +14,7 @@ export default function Home() {
       {
         "@type": "WebSite",
         name: "Indian Startup Jobs Board",
-        url: "https://isjb.pages.dev",
+        url: "https://indianstartups.work",
         description: `Browse ${totalJobs.toLocaleString()} job openings across ${totalCompanies} VC-backed startups in India. Companies from PeakXV, Accel, Lightspeed, Nexus VP, General Catalyst, and Blume Ventures.`,
       },
       {
